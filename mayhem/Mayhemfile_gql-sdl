@@ -1,0 +1,9 @@
+project: savantenvs/agoo
+target: gql-sdl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gql-sdl/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gql_sdl
+    libfuzzer: true
+    timeout: 5

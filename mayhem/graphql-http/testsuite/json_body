@@ -1,0 +1,1 @@
+{"query":"query Q($n: String!) { artist(name: $n) { name } }","variables":{"n":"x"},"operationName":"Q"}

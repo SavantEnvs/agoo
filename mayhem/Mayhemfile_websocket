@@ -1,0 +1,9 @@
+project: savantenvs/agoo
+target: websocket
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/websocket/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_websocket
+    libfuzzer: true
+    timeout: 10

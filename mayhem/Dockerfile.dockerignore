@@ -1,0 +1,7 @@
+# Build outputs of mayhem/build.sh and local fuzzing leftovers (the .git history stays in the context).
+/fuzz_*
+/mayhem/build/
+/crash-*
+/leak-*
+/timeout-*
+/ctrf-report.json

@@ -1,0 +1,4 @@
+GET /assets/something.txt HTTP/1.1
+Host: localhost
+Accept: */*
+
