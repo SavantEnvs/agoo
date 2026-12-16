@@ -1,0 +1,1 @@
+{ thing(id: "1") { ... on Song { name } ... on Artist { name } __typename } }

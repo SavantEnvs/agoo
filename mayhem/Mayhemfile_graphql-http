@@ -1,0 +1,9 @@
+project: savantenvs/agoo
+target: graphql-http
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/graphql-http/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_graphql_http
+    libfuzzer: true
+    timeout: 10

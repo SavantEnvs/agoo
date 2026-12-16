@@ -1,0 +1,3 @@
+GET /graphql?query=%7B__schema%7BqueryType%7Bname%7D%7D%7D&indent=2 HTTP/1.1
+Host: localhost
+

@@ -1,0 +1,6 @@
+POST /graphql HTTP/1.1
+Host: localhost
+Content-Type: application/graphql
+Content-Length: 30
+
+{ artist(name: "x") { name } }

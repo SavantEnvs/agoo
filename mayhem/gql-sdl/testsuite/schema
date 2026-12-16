@@ -1,0 +1,29 @@
+"""An artist."""
+type Artist {
+  name: String!
+  songs(first: Int): [Song]
+  origin: [String]
+  genre: Genre
+}
+type Song {
+  name: String!
+  artist: Artist
+  duration: Int
+  release: Time
+  likes: Float
+}
+enum Genre { ROCK POP JAZZ }
+union Thing = Artist | Song
+interface Named { name: String! }
+input SongInput { name: String! duration: Int = 1 artist: String }
+type Query {
+  artist(name: String!): Artist
+  artists(genre: Genre, limit: Int): [Artist]
+  thing(id: ID): Thing
+  hello(name: String): String
+}
+type Mutation {
+  like(artist: String!, song: String!, input: SongInput): Song
+}
+schema { query: Query mutation: Mutation }
+

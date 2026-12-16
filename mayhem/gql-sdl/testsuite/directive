@@ -1,0 +1,4 @@
+directive @deprecated(reason: String = "No longer supported") on FIELD_DEFINITION | ENUM_VALUE
+scalar Date
+extend type Query { now: Date }
+type Query { x: Int }

@@ -1,0 +1,1 @@
+query Q($n: String = "x") { artist(name: $n) { name ...F songs { name duration } } } fragment F on Artist { genre origin }
